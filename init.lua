@@ -10,10 +10,13 @@ vim.o.cc = "80"
 vim.o.tabstop = 4
 vim.o.shiftwidth = 4
 vim.o.softtabstop = 4
--- vim.o.background = 'dark'
 vim.o.foldmethod = 'syntax'
-vim.o.fillchars = 'stl: ,stlnc: ,vert: ,fold:-,diff:-'
+vim.opt.fillchars = {
+  eob = " "
+}
+vim.opt.laststatus = 3
 vim.o.termguicolors = false
+vim.o.winborder = "solid"
 
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
@@ -26,4 +29,4 @@ require('navigation')
 require('editor')
 require('debugger')
 
-cmd([[colorscheme solarized8]])
+cmd([[colorscheme gruvbox]])

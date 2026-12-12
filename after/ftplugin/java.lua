@@ -1,5 +1,6 @@
 vim.lsp.enable('jdtls')
 local dap, dapui = require("dap"), require("dapui")
+local port = 5578
 
 dap.adapters.java = function(callback)
   -- FIXME:
